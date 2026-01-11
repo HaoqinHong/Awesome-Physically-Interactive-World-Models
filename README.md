@@ -1,6 +1,6 @@
-### Awesome-Physics-Inspired-Vision-Understanding
+### Awesome-Physically-Interactive-World-Models
 
-A curated list of papers and open-source resources focused on Physics-Inspired Vision Understanding, intended to keep pace with the anticipated surge of research in the coming months. If you have any additions or suggestions, feel free to contribute. Additional resources like blog posts, videos, etc. are also welcome.
+A curated list of papers and open-source resources focused on Physically Interactive World Models, intended to keep pace with the anticipated surge of research in the coming months. If you have any additions or suggestions, feel free to contribute. Additional resources like blog posts, videos, etc. are also welcome.
 
 ## Table of contents
 
