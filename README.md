@@ -59,6 +59,7 @@ A curated list of papers and open-source resources focused on Physics-Inspired V
 ## Update Log
 
 <details span><summary><b>Details</b></summary>
+<li> 2025-1-11 by Haoqin Hong: Update My Work PIDG (AAAI-26)</li>
 <li>2025-5-7 by Haoqin Hong: Update PhysTwin.</li>
 <li>2025-3-8 by Haoqin Hong: Update CVPR 2025 Papers.</li>
 <li>2025-2-28 by Haoqin Hong: Update 3D Gaussian Splatting Papers.</li>
@@ -72,10 +73,23 @@ A curated list of papers and open-source resources focused on Physics-Inspired V
 
 </details>
 
+## News
+<li> 2025.11   🎉 My first-author paper "Physics-Informed Deformable Gaussian Splatting" was accepted by AAAI 2026. See you in Singapore!</li>
+
 ## Solution of Inverse Problems Using NeRF or 3DGS
+### 2026
+#### [AAAI 2026 & My Work] Physics-Informed Deformable Gaussian Splatting: Towards Unified Constitutive Laws for Time-Evolving Material Field
+**Authors:** Haoqin Hong, Ding Fan, Fubin Dou, Zhi-Li Zhou, Haoran Sun, Congcong Zhu, Jingrun Chen
+<details span><summary><b>Abstract</b></summary>
+Recently, 3D Gaussian Splatting (3DGS), an explicit scene representation technique, has shown significant promise for dynamic novel-view synthesis from monocular video input. However, purely data-driven 3DGS often struggles to capture the diverse physics-driven motion patterns in dynamic scenes. To fill this gap, we propose Physics-Informed Deformable Gaussian Splatting (PIDG), which treats each Gaussian particle as a Lagrangian material point with time-varying constitutive parameters and is supervised by 2D optical flow via motion projection. Specifically, we adopt static-dynamic decoupled 4D decomposed hash encoding to reconstruct geometry and motion efficiently. Subsequently, we impose the Cauchy momentum residual as a physics constraint, enabling independent prediction of each particle's velocity and constitutive stress via a time-evolving material field. Finally, we further supervise data fitting by matching Lagrangian particle flow to camera-compensated optical flow, which accelerates convergence and improves generalization. Experiments on a custom physics-driven dataset as well as on standard synthetic and real-world datasets demonstrate significant gains in physical consistency and monocular dynamic reconstruction quality.
+</details>
+<a href="https://arxiv.org/abs/2511.06299">📄 Paper</a>  
+<a href="https://haoqinhong.github.io/Physics-Informed-Deformable-Gaussian-Splatting.github.io/">🌐 Project Page</a>  
+<a href="https://github.com/SCAILab-USTC/Physics-Informed-Deformable-Gaussian-Splatting">💻 Code</a>
+
 
 ### 2025
-#### PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos
+#### [ICCV 2025] PhysTwin: Physics-Informed Reconstruction and Simulation of Deformable Objects from Videos
 **Authors:** Hanxiao Jiang, Hao-Yu Hsu, Kaifeng Zhang, Hsin-Ni Yu, Shenlong Wang, Yunzhu Li
 <details span><summary><b>Abstract</b></summary>
 Creating a physical digital twin of a real-world object has immense potential in robotics, content creation, and XR. In this paper, we present PhysTwin, a novel framework that uses sparse videos of dynamic objects under interaction to produce a photo- and physically realistic, real-time interactive virtual replica. Our approach centers on two key components: (1) a physics-informed representation that combines spring-mass models for realistic physical simulation, generative shape models for geometry, and Gaussian splats for rendering; and (2) a novel multi-stage, optimization-based inverse modeling framework that reconstructs complete geometry, infers dense physical properties, and replicates realistic appearance from videos. Our method integrates an inverse physics framework with visual perception cues, enabling high-fidelity reconstruction even from partial, occluded, and limited viewpoints. PhysTwin supports modeling various deformable objects, including ropes, stuffed animals, cloth, and delivery packages. Experiments show that PhysTwin outperforms competing methods in reconstruction, rendering, future prediction, and simulation under novel interactions. We further demonstrate its applications in interactive real-time simulation and model-based robotic motion planning.
