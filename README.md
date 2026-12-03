@@ -20,6 +20,8 @@ A curated list of papers and open-source resources focused on Physically Interac
 
 <a href="https://github.com/BestJunYu/Awesome-Physics-aware-Generation?tab=readme-ov-file#physics-understanding-from-videosobservations"> **Awesome-Physics-aware-Generation**</a>
 
+<a href="https://github.com/fendouai/awesome-embodied-ai"> **Awesome Embodied AI**</a> — Robotics simulation tools, world-model references, and embodied AI datasets.
+
 <a href="https://github.com/HaoqinHong/Physics-for-Graphics-Notes">**Physics for Computer Graphics Self-Studying Plan**</a> (By Myself)
 
 **🫡 [Keep Updating] Paper Interpretation** (By Myself, only allowed for studying):
